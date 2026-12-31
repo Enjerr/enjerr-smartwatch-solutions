@@ -1,0 +1,20 @@
+{
+  "name": "RunSync Precision",
+  "short_name": "RunSync",
+  "description": "Corrección biomecánica y fisiológica de pasos, distancia y calorías para smartwatches Tuyoma y OnWear Pro.",
+  "start_url": "/enjerr-smatch-solutions/",
+  "scope": "/enjerr-smatch-solutions/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#e11d48",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
