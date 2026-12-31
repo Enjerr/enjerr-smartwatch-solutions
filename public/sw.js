@@ -1,5 +1,5 @@
-const CACHE_NAME = 'runsync-precision-v2';
-const BASE_PATH = '/enjerr-smatch-solutions';
+const CACHE_NAME = 'runsync-precision-v3';
+const BASE_PATH = '/enjerr-smartwatch-solutions';
 const STATIC_ASSETS = [
   `${BASE_PATH}/`,
   `${BASE_PATH}/manifest.json`,

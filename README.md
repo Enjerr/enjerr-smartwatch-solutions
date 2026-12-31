@@ -2,7 +2,7 @@
 
 Progressive Web App (PWA) mobile-first diseñada para corregir y recalcular con rigor fisiológico los pasos, la distancia y el gasto calórico de smartwatches genéricos (**Tuyoma**) gestionados con **OnWear Pro**.
 
-🌐 **App en vivo (PWA):** [https://enjerr.github.io/enjerr-smatch-solutions/](https://enjerr.github.io/enjerr-smatch-solutions/)
+🌐 **App en vivo (PWA):** [https://enjerr.github.io/enjerr-smartwatch-solutions/](https://enjerr.github.io/enjerr-smartwatch-solutions/)
 
 ---
 
